@@ -2,4 +2,4 @@
 
 Bible study software
 
-[Development](./Development.md)
+[Development](https://github.com/BibleQuote/BibleQuote/wiki/Development)
