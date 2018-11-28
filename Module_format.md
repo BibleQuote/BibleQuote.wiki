@@ -14,6 +14,10 @@
 
 ### Legacy attributes
 
+#### Removed attributes
+
+- `StrongsDirectory`
+
 #### General attributes
 
 - `BibleName`
